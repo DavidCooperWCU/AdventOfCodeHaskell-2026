@@ -78,3 +78,195 @@ executable Day1
     default-language: Haskell2010
 
 
+
+executable Day2
+    -- Import common warning flags.
+    import:           warnings
+
+    -- .hs or .lhs file containing the Main module.
+    main-is:          Day2.hs
+    
+    -- Modules included in this executable, other than Main.
+    -- other-modules:
+
+    -- LANGUAGE extensions used by modules in this package.
+    -- other-extensions:
+
+    -- Other library packages from which modules are imported.
+    build-depends:    base,split,containers,array,unordered-containers,hashable
+
+    -- Directories containing source files.
+    hs-source-dirs:   .
+
+    -- Base language which the package is written in.
+    default-language: Haskell2010
+
+
+executable Day3
+    -- Import common warning flags.
+    import:           warnings
+
+    -- .hs or .lhs file containing the Main module.
+    main-is:          Day3.hs
+    
+    -- Modules included in this executable, other than Main.
+    -- other-modules:
+
+    -- LANGUAGE extensions used by modules in this package.
+    -- other-extensions:
+
+    -- Other library packages from which modules are imported.
+    build-depends:    base,split,containers,array,unordered-containers,hashable,monad-loops
+
+    -- Directories containing source files.
+    hs-source-dirs:   .
+
+    -- Base language which the package is written in.
+    default-language: Haskell2010
+
+    ghc-options:      -O2
+
+
+executable Day4
+    -- Import common warning flags.
+    import:           warnings
+
+    -- .hs or .lhs file containing the Main module.
+    main-is:          Day4.hs
+    
+    -- Modules included in this executable, other than Main.
+    -- other-modules:
+
+    -- LANGUAGE extensions used by modules in this package.
+    -- other-extensions:
+
+    -- Other library packages from which modules are imported.
+    build-depends:    base,split,containers,array,unordered-containers,hashable,monad-loops
+
+    -- Directories containing source files.
+    hs-source-dirs:   .
+
+    -- Base language which the package is written in.
+    default-language: Haskell2010
+
+    ghc-options:      -O2
+
+
+executable Day5
+    -- Import common warning flags.
+    import:           warnings
+
+    -- .hs or .lhs file containing the Main module.
+    main-is:          Day5.hs
+    
+    -- Modules included in this executable, other than Main.
+    -- other-modules:
+
+    -- LANGUAGE extensions used by modules in this package.
+    -- other-extensions:
+
+    -- Other library packages from which modules are imported.
+    build-depends:    base,split,containers,array,unordered-containers,hashable,monad-loops
+
+    -- Directories containing source files.
+    hs-source-dirs:   .
+
+    -- Base language which the package is written in.
+    default-language: Haskell2010
+
+    ghc-options:      -O2
+
+
+executable Day6
+    -- Import common warning flags.
+    import:           warnings
+
+    -- .hs or .lhs file containing the Main module.
+    main-is:          Day6.hs
+    
+    -- Modules included in this executable, other than Main.
+    -- other-modules:
+
+    -- LANGUAGE extensions used by modules in this package.
+    -- other-extensions:
+
+    -- Other library packages from which modules are imported.
+    build-depends:    base,split,containers,array,unordered-containers,hashable,monad-loops,bimap
+
+    -- Directories containing source files.
+    hs-source-dirs:   .
+
+    -- Base language which the package is written in.
+    default-language: Haskell2010
+
+    ghc-options:      -O2
+
+executable Day7
+    -- Import common warning flags.
+    import:           warnings
+
+    -- .hs or .lhs file containing the Main module.
+    main-is:          Day7.hs
+    
+    -- Modules included in this executable, other than Main.
+    -- other-modules:
+
+    -- LANGUAGE extensions used by modules in this package.
+    -- other-extensions:
+
+    -- Other library packages from which modules are imported.
+    build-depends:    base,split,containers,array,unordered-containers,hashable,monad-loops,bimap
+
+    -- Directories containing source files.
+    hs-source-dirs:   .
+
+    -- Base language which the package is written in.
+    default-language: Haskell2010
+
+    
+executable Day8
+    -- Import common warning flags.
+    import:           warnings
+
+    -- .hs or .lhs file containing the Main module.
+    main-is:          Day8.hs
+    
+    -- Modules included in this executable, other than Main.
+    -- other-modules:
+
+    -- LANGUAGE extensions used by modules in this package.
+    -- other-extensions:
+
+    -- Other library packages from which modules are imported.
+    build-depends:    base,split,containers,array,unordered-containers,hashable,monad-loops,bimap
+
+    -- Directories containing source files.
+    hs-source-dirs:   .
+
+    -- Base language which the package is written in.
+    default-language: Haskell2010
+
+    
+executable Day9
+    -- Import common warning flags.
+    import:           warnings
+
+    -- .hs or .lhs file containing the Main module.
+    main-is:          Day9.hs
+    
+    -- Modules included in this executable, other than Main.
+    -- other-modules:
+
+    -- LANGUAGE extensions used by modules in this package.
+    -- other-extensions:
+
+    -- Other library packages from which modules are imported.
+    build-depends:    base,split,containers,array,unordered-containers,hashable,monad-loops,bimap
+
+    -- Directories containing source files.
+    hs-source-dirs:   .
+
+    -- Base language which the package is written in.
+    default-language: Haskell2010
+
+    
