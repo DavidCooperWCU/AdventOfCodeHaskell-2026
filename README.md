@@ -1,6 +1,10 @@
-# Advent Of Code Heskell Starter
+# Advent Of Code Haskell 2026
 
-This is starter code for Advent of Code using an IO main to call part1 and part2 on an array of strings from a file. The main will read the file and convert it to an array of strings, and pass the array to each part, then print the string that it returns.
+This has the code for 2026 Advent. Day 6 part 2 was solved by mapping using excel, and Day11 part 1 was solved with python because of the natural mapping to python.
+
+As of Dec 17, Days 1-4 were solved parts 1 and 2 using Haskell, and Days5-9 part 1 was solved using Haskell.
+
+Other solutions are pending.
 
 ## How to use
 
